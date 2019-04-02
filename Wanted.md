@@ -24,13 +24,19 @@ I thought that the output of the file command looked strange. So, I compared it 
 
 This was definitely different. So, I decided to use `binwalk` to analyze further.  This revealed the following.
 
-> ~/Downloads/ccwanted$ binwalk WANTED.pdf 
+`~/Downloads/ccwanted$ binwalk WANTED.pdf `
 
-> DECIMAL       HEXADECIMAL     DESCRIPTION
-> --------------------------------------------------------------------------------
-> 27            0x1B            Zip archive data, at least v2.0 to extract, compressed size: 146649, uncompressed size: 146649, name: WANTED.pdf
-> 146716        0x23D1C         Zip archive data, at least v2.0 to extract, compressed size: 7020, uncompressed size: 13864, name: YOU_NEED_TO_DIG_DEEPER
-> 153912        0x25938         End of Zip archive
+
+
+ `DECIMAL       HEXADECIMAL     DESCRIPTION`
+
+ `-------------------------------------------------------------------------------`
+
+ `27            0x1B            Zip archive data, at least v2.0 to extract, compressed size: 146649, uncompressed size: 146649, name: WANTED.pdf`
+
+ `146716        0x23D1C         Zip archive data, at least v2.0 to extract, compressed size: 7020, uncompressed size: 13864, name: YOU_NEED_TO_DIG_DEEPER`
+
+` 153912        0x25938         End of Zip archive`
 
 Looking at it, it seemed that I was not only dealing with a pdf, but I was also dealing with a zip archive. I tested this by using the `unzip` command.
 
