@@ -29,7 +29,11 @@ Cheers<br>
 
 ***
 
-Going to the web page in the description, I saw a password field. I tried some basic SQL injection and command injection attacks, but they I had a suspicion that the code snippet had something to do with finding the flag. Searching by php and in_array and exploit, I found the following web page with an interesting description concerning php type juggling: https://www.netsparker.com/blog/web-security/php-type-juggling-vulnerabilities/.
+Going to the web page in the description, I saw a password field. 
+
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/cctopsecret-password.png" width="450">
+
+I tried some basic SQL injection and command injection attacks, but they I had a suspicion that the code snippet had something to do with finding the flag. Searching by php and in_array and exploit, I found the following web page with an interesting description concerning php type juggling: https://www.netsparker.com/blog/web-security/php-type-juggling-vulnerabilities/.
 
 Reading through the description, it looked like I could trick the array comparison to returning true if I passed it a type that it was not expecting. I needed to inspect what was being transferred to the server, so I started up Burp and proxied the requests to see what actually was being passed.
 
