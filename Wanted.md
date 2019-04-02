@@ -12,8 +12,8 @@ There was a file to download; WANTED.pdf. Opening it revealed a very orange pict
 
 I treed opening it in a PDF viewer, Gimp and Open Office, but these tools didn't give me any further clues.  I didn't have Adobe Acrobat, so I could not convert the file back for editing. I thought about looking for an open source PDF editor. But, I decided to first inspect the file using the `file` command.
 
-> ~/Downloads/ccwanted$ file WANTED.pdf 
-> WANTED.pdf: data
+`~/Downloads/ccwanted$ file WANTED.pdf` 
+`WANTED.pdf: data`
 
 I thought that the output of the file command looked strange. So, I compared it against another pdf that I had on my computer.
 
