@@ -1,4 +1,7 @@
 The problem "Top Secret" had the following description:
+
+***
+
 We found a jabber log with this message:
 <br>
 <br>
@@ -23,3 +26,12 @@ BTW inside I left a very important message for you.
 <br>
 Cheers<br>
 <i>Your Captain</i>
+
+***
+
+Going to the web page in the description, I saw a password field. I tried some basic SQL injection and command injection attacks, but they I had a suspicion that the code snippet had something to do with finding the flag. Searching by php and in_array and exploit, I found the following web page with an interesting description concerning php type juggling: https://www.netsparker.com/blog/web-security/php-type-juggling-vulnerabilities/.
+
+Reading through the description, it looked like I needed to be able to submit an array with a specific type. I needed to inspect what was being transferred, so I started up Burp and proxied the requests to see what actually was being passed.
+
+
+
