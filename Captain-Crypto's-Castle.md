@@ -39,4 +39,4 @@ After submitting the form, the following message was displayed:
 
 After logging in with the displayed password, Captain Crypto's profile (and the flag) were displayed.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-profil.png" width="400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-profil.png" width="500">
