@@ -60,7 +60,7 @@ Looking at it, it seemed that I was not only dealing with a pdf, but I was also 
 
 This left me with two interesting files: WANTED2.pdf and YOU_NEED_TO_DIG_DEEPER. I opened the second file, and it revealed the following image.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-deeper.jpg" width="400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-deeper.jpg" width="600">
 
 I went to https://passwordsgenerator.net/sha1-hash-generator/ and used the SHA-1 generator to calculate the hash for the flag. In the end, the flag was the following:
 
