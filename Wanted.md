@@ -40,14 +40,21 @@ This was definitely different. So, I decided to use `binwalk` to analyze further
 
 Looking at it, it seemed that I was not only dealing with a pdf, but I was also dealing with a zip archive. I tested this by using the `unzip` command.
 
-> ~/Downloads/ccwanted$ unzip WANTED.pdf
-> Archive:  WANTED.pdf
-> error [WANTED.pdf]:  missing 67 bytes in zipfile
->   (attempting to process anyway)
-> replace WANTED.pdf? [y]es, [n]o, [A]ll, [N]one, [r]ename: r
-> new name: WANTED2.pdf
->  extracting: WANTED2.pdf             
->   inflating: YOU_NEED_TO_DIG_DEEPER
+`~/Downloads/ccwanted$ unzip WANTED.pdf`
+
+ `Archive:  WANTED.pdf`
+
+ `error [WANTED.pdf]:  missing 67 bytes in zipfile`
+
+   `(attempting to process anyway)`
+
+ `replace WANTED.pdf? [y]es, [n]o, [A]ll, [N]one, [r]ename: r`
+
+ `new name: WANTED2.pdf`
+
+  `extracting: WANTED2.pdf             `
+
+  `inflating: YOU_NEED_TO_DIG_DEEPER`
 
 This left me with two interesting files: WANTED2.pdf and YOU_NEED_TO_DIG_DEEPER. I opened the second file, and it revealed the following image.
 
