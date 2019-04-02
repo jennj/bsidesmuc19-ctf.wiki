@@ -20,7 +20,7 @@ I decided to take a look at the link "Forgot Password?". The forgot password scr
 
 The username at this point was unknown. The IBAN value was provided in the Captain Crypto's Demand challenge (the very first CTF challenge). And, the last question, the worst password, could be found online.  This left the username.  I tried CaptainCrypto and different variations of this, but I wasn't able to guess.  So, I went back to the original description and read more closely.
 
-`Captain Crypto seems to be building his own social network`
+> Captain Crypto seems to be building his own social network
 
 I thought about it and guessed that maybe he might have an account in another social network. After looking quickly at Facebook and Twitter, I found a suspicious account in Twitter.
 
