@@ -1,6 +1,8 @@
 Captain Crypto's Castle had the following description.
 
-![Captain Crypto's Castle Problem Description](https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle.png)
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle.png" width="200">
+
+![Captain Crypto's Castle Problem Description]()
 
 Going to the website, the following login mask was presented:
 
