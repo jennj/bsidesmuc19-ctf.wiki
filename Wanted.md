@@ -10,9 +10,9 @@ The Wanted problem had the following description:
 
 There was a file to download; WANTED.pdf. Opening it revealed a very orange picture.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-pdf.png" width="400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-pdf.png" width="550">
 
-I treed opening it in a PDF viewer, Gimp and Open Office, but these tools didn't give me any further clues.  I didn't have Adobe Acrobat, so I could not convert the file back for editing. I thought about looking for an open source PDF editor. But, I decided to first inspect the file using the `file` command.
+I tried opening it in a PDF viewer, Gimp and Open Office, but these tools didn't give me any further clues.  I didn't have Adobe Acrobat, so I could not convert the file back for editing. I thought about looking for an open source PDF editor. But, I decided to first inspect the file using the `file` command.
 
 `~/Downloads/ccwanted$ file WANTED.pdf`
 
