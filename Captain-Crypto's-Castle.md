@@ -35,7 +35,7 @@ This user had the right name, was a follower of @BSidesMunich.  Using the follow
 
 After submitting the form, the following message was displayed:
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-loginhere.png" width="300">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-loginhere.png" width="200">
 
 After logging in with the displayed password, Captain Crypto's profile (and the flag) were displayed.
 
