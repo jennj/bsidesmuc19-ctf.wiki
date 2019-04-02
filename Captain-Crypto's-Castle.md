@@ -1,12 +1,10 @@
 Captain Crypto's Castle had the following description.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle.png" width="200">
-
-![Captain Crypto's Castle Problem Description]()
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle.png" width="400">
 
 Going to the website, the following login mask was presented:
 
-![Login Mask](https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-login.png)
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-login.png" width="400">
 
 After trying a few basic things: 
 * sql injection, 
