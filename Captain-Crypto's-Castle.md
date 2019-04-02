@@ -1,6 +1,6 @@
 Captain Crypto's Castle had the following description.
 
-![Captain Crypto's Castle Problem Description](https://www.dropbox.com/s/vpf1j7n2le8uqxo/captaincryptoscastle.png?dl=0)
+![Captain Crypto's Castle Problem Description](https://www.dropbox.com/s/vpf1j7n2le8uqxo/captaincryptoscastle.png)
 
 Going to the website, the following login mask was presented:
 
