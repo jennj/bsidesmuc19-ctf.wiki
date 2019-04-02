@@ -4,7 +4,7 @@ Captain Crypto's Castle had the following description.
 
 Going to the website, the following login mask was presented:
 
-![Login Mask](https://www.dropbox.com/s/jgrj2pbwdqupl8y/login.png?dl=0)
+![Login Mask](https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle-login.png)
 
 After trying a few basic things: sql injection, command injection, XSS, I decided to take a look at the link "Forgot Password?". The forgot password screen shows a set of questions to answer to recover a password. This, of course, is not good practice. So, I figured this was likely the way to get to Captain's Crypto's information. The password reset page asked for 3 different pieces of information.
 
