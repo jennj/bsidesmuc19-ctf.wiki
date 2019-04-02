@@ -29,9 +29,9 @@ I thought about it and guessed that maybe he might have an account in another so
 
 This user had the right name, was a follower of @BSidesMunich.  Using the following information:
 
-`User: MucCrypto`
-`IBAN: DE91500105174425265142`
-`Worst Password: 123456`
+> User: MucCrypto
+> IBAN: DE91500105174425265142
+> Worst Password: 123456
 
 After submitting the form, the following message was displayed:
 
