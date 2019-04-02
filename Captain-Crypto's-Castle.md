@@ -1,6 +1,8 @@
 Captain Crypto's Castle had the following description.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptoscastle.png" width="500">
+> Captain Crypto seems to be building his own social network, "Captain Crypto's Castle"! Get in to steal his identity!
+
+> http://challenges.ctfd.io:30018/
 
 Going to the website, the following login mask was presented:
 
