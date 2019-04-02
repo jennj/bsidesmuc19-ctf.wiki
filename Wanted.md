@@ -10,6 +10,8 @@ The Wanted problem had the following description:
 
 There was a file to download; WANTED.pdf. Opening it revealed a very orange picture.
 
+<a href="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-pdf.png" width="400">
+
 I treed opening it in a PDF viewer, Gimp and Open Office, but these tools didn't give me any further clues.  I didn't have Adobe Acrobat, so I could not convert the file back for editing. I thought about looking for an open source PDF editor. But, I decided to first inspect the file using the `file` command.
 
 `~/Downloads/ccwanted$ file WANTED.pdf`
@@ -57,6 +59,8 @@ Looking at it, it seemed that I was not only dealing with a pdf, but I was also 
   `inflating: YOU_NEED_TO_DIG_DEEPER`
 
 This left me with two interesting files: WANTED2.pdf and YOU_NEED_TO_DIG_DEEPER. I opened the second file, and it revealed the following image.
+
+<a href="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/captaincryptowanted-deeper.jpg">
 
 I went to https://passwordsgenerator.net/sha1-hash-generator/ and used the SHA-1 generator to calculate the hash for the flag. In the end, the flag was the following:
 
