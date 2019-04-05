@@ -83,4 +83,6 @@ This eax value remained the constant value that was used for comparison through 
 
 Passing the integer value to the program on the server resulted in the successful running of the program and access to the flag file contents.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-success.png" width=400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-success.png" width="400">
+
+Yay!
