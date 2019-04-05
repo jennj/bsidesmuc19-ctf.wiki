@@ -77,8 +77,9 @@ This xor operation modifies my inputted value to something slightly different an
 
 This eax value remained the constant value that was used for comparison through the rest of that program.  Since xor is a two way function, I prepared my value by xor-ing the compare value 0x12344321 by 0x84ff and then converted to an integer. The result was:
 
->>> 0x12344321 ^ 0x84ff
-305448926
+> 0x12344321 ^ 0x84ff
+
+> 305448926
 
 Passing this value to the program on the server resulted in the successful running of the program and access to the flag file contents.
 
