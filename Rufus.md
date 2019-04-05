@@ -61,7 +61,7 @@ The value that I need has `0x12` in the 1st byte position.
 
 The values that I need to pass has `0x3443` in the 2nd and 3rd byte positions.
 
-Put together, this value is 0x12344321.  Somehow I needed to get this value into the program.  As ASCII, this value has unprintable values. I took a quick look at the program to see if I needed to write a python script to pass the values to the program, and I noticed a very interesting function call, `atoi`.
+Put together, this value is 0x12344321.  Somehow I needed to get this value into the program.  As ASCII, this value has unprintable values. I took a quick look at the program to see if I needed to write a python script to pass the non-printable values to the program, and I noticed a very interesting function call, `atoi`.
 
 <img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-atoi.png" width="500">
 
