@@ -63,7 +63,7 @@ The values that I need to pass has `0x3443` in the 2nd and 3rd byte positions.
 
 Put together, this value is 0x12344321.  Somehow I needed to get this value into the program.  As ASCII, this value has unprintable values. I took a quick look at the program to see if I needed to write a python script to pass the non-printable values to the program, and I noticed a very interesting function call, `atoi`.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-atoi.png" width="500">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-atoi.png" width="600">
 
 According to https://www.tutorialspoint.com/c_standard_library/c_function_atoi.htm, atoi converts a number represented as a string into the integer represented by the string. So, string '255' would become the integer value `255` and would be stored as `0xFF` in memory. So, I tried entering the value `305414945` (integer value of `0x12344321`) into the program. This resulted in a failure.
 
