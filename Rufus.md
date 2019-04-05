@@ -35,9 +35,9 @@ Then I disassembled main as a starting point.  There I saw some very interesting
 - comparesMiddleByte
 - winnerWinnerChickenDinner
 
-My assumption is that `winnerWinnerChickenDinner` was the function that was called when the correct value is provided. The other 3 functions looked suspiciously like functions that performed the checks on the entered value.  I disassembled each of the compare... functions and added a breakpoint at the only `cmp` statements in those functions. I wanted to inspect the values that were being compared.  Each of the functions had a similar `cmp` call.  This is an example from `compareLowerByte`.
+My assumption is that `winnerWinnerChickenDinner` was the function that was called when the correct value is provided. The other 3 functions looked suspiciously like functions that performed the checks on the entered value.  I disassembled each of the `compare...` functions and added a breakpoint at the only `cmp` statements in those functions. I wanted to inspect the values that were being compared.  Each of the functions had a similar `cmp` call.  This is an example from `compareLowerByte`.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-compareLowerByte-cmp.png" width="400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-compareLowerByte-cmp.png" width="500">
 
 As can be seen, there is a comparison between the value that was stored in register `eax` and the `DWORD` at the address stored in the `rbp` register minus the value `0xc` (in all cases, this was `0x7fffffffdb74`).
 
