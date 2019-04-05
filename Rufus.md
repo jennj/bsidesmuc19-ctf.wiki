@@ -28,7 +28,7 @@ Entering "3" resulted in failure.  So, using gdb enhanced with [PEDA](https://gi
 Then I disassembled main as a starting point.  There I saw some very interesting function calls.
 
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-disass-main-highlighted.png" width="600">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-disass-main-highlighted.png" width="700">
 
 - compareLowerByte
 - compareHigherByte
@@ -39,7 +39,7 @@ My assumption is that `winnerWinnerChickenDinner` was the function that was call
 
 <img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-compareLowerByte-cmp.png" width="500">
 
-As can be seen, there is a comparison between the value that was stored in register `eax` and the `DWORD` at the address stored in the `rbp` register minus the value `0xc` (in all cases, this was `0x7fffffffdb74`).
+As can be seen, there is a comparison between the value that was stored in register `eax` and the `DWORD` at the address stored in the `rbp` register minus the value `0xc` (in all cases, the resulting address was`0x7fffffffdb74`).
 
 Running the program and stopping at the cmp instructions, I observed the values against which my entered value was compared. The following was discovered:
 
