@@ -17,12 +17,12 @@ After ssh-ing to the server, I found an executable file and a file which I could
 
 Running the executable locally, I observed that I needed to provide input when prompted.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-fail.png" width="350">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-fail.png" width="400">
 
 
 Entering "3" resulted in failure.  So, using gdb enhanced with [PEDA](https://github.com/longld/peda), I opened the executable in the debugger. Before starting, I changed the display of the disassembler to intel.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-disassembly-flavor.png" width="400">
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/rufus-disassembly-flavor.png" width="350">
 
 
 Then I disassembled main as a starting point.  There I saw some very interesting function calls.
