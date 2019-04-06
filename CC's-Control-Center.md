@@ -8,6 +8,8 @@ This problem had the following description.
 
 At the web address was a login mask.
 
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/cccc-login.png" width="500">
+
 I ran nikto, but it resulted only a couple of false positives and useless findings. I manually attempted some SQL injection. This also resulted in nothing. I proxied the traffic over burp and inspected the traffic when I attempted to log in.  A token value in the header caught my attention.
 
 `token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzc28iLCJpYXQiOjE1NTQyNzAyNTEsInVpZCI6MTU2LCJleHAiOjE1NTQyODAyNTEsIm5hbWUiOiJBbm9ueW1vdXMiLCJhZG1pbiI6ImZhbHNlIiwiaW50SUQiOiJiYzQ4YjkxMi1kMmU5LTQ5NGQtOTU1NC1iNjhhYTE1YjkxMWIifQ.MHO2IJ4gWgrgKW4hqqAhlF57EOS92reHUm-36debzhw`
