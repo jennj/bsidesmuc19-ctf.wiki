@@ -8,6 +8,9 @@ Cyber Police Self Service had the following description:
 > Captain Crypto
 
 The website showed three input fields for First Name, Last Name and Email
+
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-form.png" />
+
 When entering some data and submitting the form, the following message is displayed:
 
 > Hello Test Test,
@@ -88,9 +91,13 @@ This resulted in a serialized pickle object that looks like:
 
 `.`
 
-I base64 encoded the object, and sent it via the header via Burp repeater.
+I base64 encoded the object, and sent it via the header via Burp repeater. 
+
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsrequestheader.png" />
 
 This resulted in a page with a listing of the files in the directory.
+
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsresults.png" />
 
 This included a flag.txt file. I tried a few versions of the cat command with various redirects to a file, and I finally got the following pickle to work.
 
