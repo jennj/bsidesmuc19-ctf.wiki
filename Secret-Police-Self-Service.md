@@ -38,7 +38,7 @@ Indeed, when inspecting the network traffic with Burp, I saw that the website se
 
 `a.base64: invalid input`
 
-`The cookie contained all three input values from the form embedded in a weird format. `
+The cookie contained all three input values from the form embedded in a weird format.
 
 I entered the first characters of the string "`(lp0`" into Google search to gather some information, and the second hit was Python Pickles which is a serialization mechanism of python. Further research showed that python pickles has some serious security issues because deserializing untrusted pickles data can lead to *remote code execution*. I found a script that helps build attack pickle payloads under: < href="https://gist.github.com/0xBADCA7/f4c700fcbb5fb8785c14">https://gist.github.com/0xBADCA7/f4c700fcbb5fb8785c14</a>.
 
@@ -62,7 +62,7 @@ As a proof of concept, I tried one of the basic exploits from the script "ls". I
 
 I base64 encoded the value at <a href="https://www.base64encode.org/">https://www.base64encode.org/</a>. I used the repeater in Burp and sent the base64 value as the session cookie.  It resulted in the follow error message from the server.
 
-
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-errormessage.png" />
 
 This was both encouraging and discouraging. The error message indicated that I had sent something unexpected. My assumption was that it was expecting a serialized object of a specific format, and what I sent was incorrect. Unfortunately, it did not result in a display of the "ls" command. 
 
