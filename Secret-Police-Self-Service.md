@@ -121,3 +121,6 @@ Using Burp repeater again, I sent a base64 encoded version of the serialized pic
 
 Browsing to http://challenges.ctfd.io:30075/upload/argh.txt gave me the following flag:
 `mucctf{0e85d401e886c69610b352b14f3e101e8d3fc193}`
+
+---------
+Write up credits: Stefan B
