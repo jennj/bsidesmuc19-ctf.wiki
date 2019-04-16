@@ -9,7 +9,7 @@ Cyber Police Self Service had the following description:
 
 The website showed three input fields for First Name, Last Name and Email
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-form.png" />
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-form.png" width="500" />
 
 When entering some data and submitting the form, the following message is displayed:
 
@@ -65,7 +65,7 @@ As a proof of concept, I tried one of the basic exploits from the script "ls". I
 
 I base64 encoded the value at <a href="https://www.base64encode.org/">https://www.base64encode.org/</a>. I used the repeater in Burp and sent the base64 value as the session cookie.  It resulted in the follow error message from the server.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-errormessage.png" />
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-errormessage.png" width="500" />
 
 This was both encouraging and discouraging. The error message indicated that I had sent something unexpected. My assumption was that it was expecting a serialized object of a specific format, and what I sent was incorrect. Unfortunately, it did not result in a display of the "ls" command. 
 
@@ -93,11 +93,11 @@ This resulted in a serialized pickle object that looks like:
 
 I base64 encoded the object, and sent it via the header via Burp repeater. 
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsrequestheader.png" />
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsrequestheader.png" width="500" />
 
 This resulted in a page with a listing of the files in the directory.
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsresults.png" />
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsresults.png" width="500" />
 
 This included a flag.txt file. I tried a few versions of the cat command with various redirects to a file, and I finally got the following pickle to work.
 
