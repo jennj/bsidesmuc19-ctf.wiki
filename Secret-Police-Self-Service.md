@@ -93,7 +93,7 @@ This resulted in a serialized pickle object that looks like:
 
 I base64 encoded the object, and sent it via the header via Burp repeater. 
 
-<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsrequestheader.png" width="500" />
+<img src="https://raw.githubusercontent.com/jennj/bsidesmuc19-ctf/master/policess-lsrequestheader.png" />
 
 This resulted in a page with a listing of the files in the directory.
 
